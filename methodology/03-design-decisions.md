@@ -1,5 +1,7 @@
 # Design Decisions
 
+**Maturity:** Validated
+
 **Cycle stage:** Decision
 
 ## Purpose

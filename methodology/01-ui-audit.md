@@ -1,5 +1,7 @@
 # UI Audit
 
+**Maturity:** Provisional
+
 **Cycle stage:** Observation → Comparison
 
 ## Purpose

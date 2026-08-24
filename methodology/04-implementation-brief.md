@@ -1,5 +1,7 @@
 # Implementation Brief
 
+**Maturity:** Provisional
+
 **Cycle stage:** Decision → Implementation
 
 ## Purpose

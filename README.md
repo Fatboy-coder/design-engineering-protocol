@@ -11,10 +11,13 @@ specific product, it belongs in that product's own repository instead, not here.
 
 This repository must remain:
 
-- generic — nothing here is derived from or scoped to a single product;
+- generic in how it's written — no product names, file paths, ratios, CSS values, screenshots,
+  or other product-specific detail in any methodology page, regardless of how much independent
+  evidence currently supports it (see "Methodology maturity" below — that's tracked separately,
+  not by naming products in the method text);
 - reusable — every document should apply to a new, unrelated product with no rewriting;
 - evidence-based — every method here replaces "looks right" with something measurable or
-  independently verifiable;
+  independently verifiable, and states honestly how much of that evidence exists so far;
 - product-agnostic — no product names, file paths, ratios, CSS values, or screenshots;
 - understandable by developers **and** AI coding agents — explicit, structured, unambiguous,
   no reliance on tacit context a reader wouldn't have;
@@ -57,17 +60,39 @@ Observation → Evidence → Comparison → Decision → Implementation → Vali
 `examples/` is reserved for future, real usage examples once they exist — it isn't created yet,
 deliberately, rather than committed empty or filled with invented placeholder content.
 
+## Methodology maturity
+
+A method being useful and well-grounded is not the same claim as a method being independently
+validated across products. Every page in `methodology/` carries an explicit maturity label so
+this repository never implies stronger cross-product evidence than actually exists. The label
+describes *how much independent evidence supports a method* — it does not describe whether the
+method's current instructions are optional. A Provisional page is still the correct thing to
+follow; it just means fewer independent projects have confirmed it generalizes yet.
+
+**Provisional**
+Extracted from at least one real project and suitable for further testing.
+
+**Validated**
+Confirmed independently in at least two materially different projects.
+
+**Stable**
+Repeated, tested and refined across several projects or contexts.
+
+See [`governance/METHODOLOGY_MATURITY.md`](./governance/METHODOLOGY_MATURITY.md) for the current
+maturity, supporting evidence, and promotion requirements for every methodology page.
+
 ## How to use this repository
 
-1. Read the methodology page for the stage you're at.
+1. Read the methodology page for the stage you're at, and note its maturity label.
 2. Copy the matching template into your project's own design documentation (e.g.
    `docs/design/`), and fill it in with your product's real observations, references, and
    decisions.
 3. Never edit your filled-in copy here — this repository only ever contains the blank method and
    the blank template, not any product's answers.
-4. If, while filling in a template, you notice the same process being reinvented in more than one
-   product, that's a signal the *method* itself needs updating here — open a change to the
-   relevant `methodology/` page, still written generically.
+4. If, while filling in a template, you notice the same process being reinvented independently in
+   a second, materially different project, that's the evidence needed to promote that page's
+   maturity label — update `governance/METHODOLOGY_MATURITY.md` and open a change to the relevant
+   `methodology/` page, still written generically, with no product names or specifics added to it.
 
 See [`CONTRIBUTING.md`](./CONTRIBUTING.md) for the bar a new methodology page or template has to
 clear before it belongs here.

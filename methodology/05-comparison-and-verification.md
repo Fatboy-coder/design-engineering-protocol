@@ -1,5 +1,7 @@
 # Comparison and Verification
 
+**Maturity:** Provisional
+
 **Cycle stage:** Validation → Retrospective
 
 ## Purpose
